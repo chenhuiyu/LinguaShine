@@ -1,4 +1,6 @@
 # LinguaShine
+
+[![Last commit](https://img.shields.io/github/last-commit/chenhuiyu/LinguaShine)](https://github.com/chenhuiyu/LinguaShine/commits) [![Stars](https://img.shields.io/github/stars/chenhuiyu/LinguaShine?style=flat)](https://github.com/chenhuiyu/LinguaShine/stargazers)
 [中文版 README](./README_CN.md)
 
 
