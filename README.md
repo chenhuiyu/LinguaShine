@@ -16,3 +16,16 @@ To use LinguaShine, follow these steps:
 2. Enter your text in the text area provided.
 3. Click the "Convert" button to convert your text.
 4. The converted text will be displayed in the text area below.
+
+## 本地运行
+
+```bash
+pip install -r requirements.txt
+streamlit run main.py
+```
+
+在线版（免安装）：https://chenhuiyu-linguashine.streamlit.app/
+
+## 技术栈
+
+Python · Streamlit · LLM API。配置见 `config.ini`（API key 请用环境变量或 Streamlit secrets，不要提交进仓库）。
