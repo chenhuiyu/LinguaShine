@@ -1,31 +1,29 @@
 # LinguaShine
 
 [![Last commit](https://img.shields.io/github/last-commit/chenhuiyu/LinguaShine)](https://github.com/chenhuiyu/LinguaShine/commits) [![Stars](https://img.shields.io/github/stars/chenhuiyu/LinguaShine?style=flat)](https://github.com/chenhuiyu/LinguaShine/stargazers)
-[中文版 README](./README_CN.md)
 
+Polish English research prose and see the edits explained in Chinese. Select one of eight section types, paste a paragraph and choose **Convert!**.
 
-LinguaShine is a tool designed to help users improve their English language skills. Whether you're a non-native speaker looking to improve your fluency or a native speaker looking to refine your grammar and vocabulary, LinguaShine has got you covered.
+[中文版](README_CN.md) · [Streamlit entry](https://chenhuiyu-linguashine.streamlit.app/) · [Section prompts](main.py)
 
-## Installation
-No installation is required. Simply visit the [LinguaShine website](https://chenhuiyu-linguashine.streamlit.app/) to access the tool.
+## Example edit
 
-## Usage
-To use LinguaShine, follow these steps:
+| Draft | Possible revision | Check |
+| --- | --- | --- |
+| The sample was tested by us at a pressure of 3 MPa. | We tested the sample at 3 MPa. | The pressure and agent stay explicit. |
 
-1. Select the language and writing style you want to use for your input text.
-2. Enter your text in the text area provided.
-3. Click the "Convert" button to convert your text.
-4. The converted text will be displayed in the text area below.
+## Run locally
 
-## 本地运行
+Run the following from the repository root. The tests use a simulated response and need no API key.
 
 ```bash
-pip install -r requirements.txt
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-app.txt
+python -m unittest test_app
 streamlit run main.py
 ```
 
-在线版（免安装）：https://chenhuiyu-linguashine.streamlit.app/
+Set `OPENAI_API_KEY` in the shell or in Streamlit secrets for live editing. Use `OPENAI_MODEL` to select a compatible chat model that accepts temperature. The default is `gpt-4o-mini`. Keep credentials local.
 
-## 技术栈
-
-Python · Streamlit · LLM API。配置见 `config.ini`（API key 请用环境变量或 Streamlit secrets，不要提交进仓库）。
+Submitting a passage sends it to OpenAI and can incur charges. Check numeric values, citations and technical claims before accepting edits.
