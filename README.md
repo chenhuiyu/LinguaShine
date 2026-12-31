@@ -27,3 +27,7 @@ streamlit run main.py
 Set `OPENAI_API_KEY` in the shell or in Streamlit secrets for live editing. Use `OPENAI_MODEL` to select a compatible chat model that accepts temperature. The default is `gpt-4o-mini`. Keep credentials local.
 
 Submitting a passage sends it to OpenAI and can incur charges. Check numeric values, citations and technical claims before accepting edits.
+
+---
+
+[Project map · 项目地图](https://github.com/chenhuiyu/chenhuiyu.github.io#项目地图--project-map) · [Translate Chinese drafts](https://github.com/chenhuiyu/InsightLean)
