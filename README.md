@@ -12,6 +12,14 @@ Polish English research prose and see the edits explained in Chinese. Select one
 | --- | --- | --- |
 | The sample was tested by us at a pressure of 3 MPa. | We tested the sample at 3 MPa. | The pressure and agent stay explicit. |
 
+## A revision you should reject
+
+**Draft** — “The treatment may reduce error by 12% in this sample.”
+
+**Fluent but misleading** — “The treatment reduces error to 12%.”
+
+The second sentence drops uncertainty, generalizes beyond the sample and changes a relative reduction into a final error rate. Keep *may*, *in this sample* and *by 12%* unless the underlying evidence changes. This is a manual review exercise.
+
 ## Run locally
 
 Run the following from the repository root. The tests use a simulated response and need no API key.
